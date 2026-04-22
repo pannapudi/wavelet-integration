@@ -9,5 +9,5 @@ edition = "2018"
 [dependencies]
 num-complex = "0.2.3"
 num-traits = "0.2.8"
-rand = "0.7.2"
+rand = "0.8.6"
 plotlib = {git = "https://github.com/milliams/plotlib.git", branch = "master"}
